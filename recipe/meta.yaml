@@ -1,13 +1,13 @@
 {% set name = "jwskate" %}
-{% set version = "0.12.2" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/jwskate-{{ version }}.tar.gz
-  sha256: 7c38b036b633d689b31c89b358823dbc8c439e4c74596cb1fceb0dfe4cf9efce
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jwskate-{{ version }}.tar.gz
+  sha256: 9aeca2f0c50ce93419e412f228aa46dbbc70b7ca6d93725a20cd6807312bf264
 
 build:
   noarch: python
